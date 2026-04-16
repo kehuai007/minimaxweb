@@ -25,7 +25,7 @@
 下载对应系统的二进制文件，运行命令：
 
 ```bash
-# Windows
+# Windows cmd终端中运行
 minimaxweb.exe -p 8080 -key 你的API密钥
 
 # Linux
@@ -73,7 +73,7 @@ minimaxweb.exe -p 8080 -key 你的API密钥
 好友立享 9折 专属优惠 + Builder 权益，你赢返利 + 社区特权！
 👉 立即参与：https://platform.minimaxi.com/subscribe/token-plan?code=nAAsoATPsf&source=link
 ---
-![立即参与](pic/MiniMax_TokenPlan_Invitation .png)
+![立即参与](pic/MiniMax_TokenPlan_Invitation.png)
 
 ## 下载地址
 
